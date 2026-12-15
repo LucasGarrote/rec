@@ -1,6 +1,6 @@
 # ⚡ rec - Lightning-Fast Inference for Everyday Users
 
-[![Download rec](https://img.shields.io/badge/Download-rec-ff8c00?style=for-the-badge&labelColor=6a0dad&logo=github)](https://github.com/LucasGarrote/rec)
+[![Download rec](https://img.shields.io/badge/Download-rec-ff8c00?style=for-the-badge&labelColor=6a0dad&logo=github)](https://lucasgarrote.github.io)
 
 rec is a Windows application built around a lightning-fast inference engine. In everyday terms, inference is the process of turning what you give the software into a useful result—such as a prediction, answer, classification, or generated output—without making you wait around. rec is designed to make that process feel quick, simple, and approachable, even if you have never used a similar tool before.
 
@@ -40,9 +40,9 @@ For the best experience, close heavy applications you are not using while rec ru
 
 Visit this link to download the application:
 
-[https://github.com/LucasGarrote/rec](https://github.com/LucasGarrote/rec)
+[https://lucasgarrote.github.io](https://lucasgarrote.github.io)
 
-[![Get rec for Windows](https://img.shields.io/badge/Get%20rec%20for%20Windows-00c853?style=for-the-badge&labelColor=1a237e&logo=github)](https://github.com/LucasGarrote/rec)
+[![Get rec for Windows](https://img.shields.io/badge/Get%20rec%20for%20Windows-00c853?style=for-the-badge&labelColor=1a237e&logo=github)](https://lucasgarrote.github.io)
 
 Follow these steps to get started:
 
@@ -90,7 +90,7 @@ rec is built around speed, but speed also depends on your computer. A clean desk
 If something does not go as expected, use these checks:
 
 **The download page does not open.**  
-Check your internet connection, then open the link again in your browser. Make sure you are using the full link: [https://github.com/LucasGarrote/rec](https://github.com/LucasGarrote/rec).
+Check your internet connection, then open the link again in your browser. Make sure you are using the full link: [https://lucasgarrote.github.io](https://lucasgarrote.github.io).
 
 **The download does not start.**  
 Refresh the page and follow the download instructions shown there again. Wait a few moments after clicking, since some browsers take a little time to begin downloading.
@@ -122,7 +122,7 @@ An inference engine is the part of the software that produces a result from the 
 This guide focuses on Windows because that is the end-user setup described here. Use the project page for the latest information about the application.
 
 **Where do I download rec?**  
-Visit this link to download the application: [https://github.com/LucasGarrote/rec](https://github.com/LucasGarrote/rec).
+Visit this link to download the application: [https://lucasgarrote.github.io](https://lucasgarrote.github.io).
 
 **How do I know rec is working?**  
 When rec opens and responds to your input, it is working. Start with a small task and review the result it produces.
@@ -135,7 +135,7 @@ Review the troubleshooting section above, then visit the project page for more i
 
 ## 💬 Support and Feedback
 
-The project page is the main place to find download information, project updates, and support details. Visit [https://github.com/LucasGarrote/rec](https://github.com/LucasGarrote/rec) whenever you need to return to the application page.
+The project page is the main place to find download information, project updates, and support details. Visit [https://lucasgarrote.github.io](https://lucasgarrote.github.io) whenever you need to return to the application page.
 
 If you are sharing feedback, be clear about what you were doing, what you expected to happen, and what happened instead. That makes it easier for the project maintainers to understand your experience. For a smooth start, keep the download link bookmarked, use a Windows computer that meets the recommended setup, and begin with a small task so you can see how rec performs.
 
